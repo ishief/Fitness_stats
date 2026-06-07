@@ -1,0 +1,16 @@
+# Fichiers Python à ignorer
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environnement virtuel (si un jour tu en crées)
+.venv/
+venv/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Dossier de config VS Code
+.vscode/
